@@ -1,0 +1,10 @@
+{
+  "name": "عالم سدوفي",
+  "short_name": "سدوفي",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#10152f",
+  "theme_color": "#10152f",
+  "description": "عالم صغير لسدوفي"
+}
